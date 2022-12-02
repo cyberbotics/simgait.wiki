@@ -3,9 +3,15 @@
 ## Requirements
 
 Ideally, you should have two screens connected to your computer: on one screen, you will run the SimGait animation in full-screen. On the other screen, you will have the movie capture software running.
+This procedure was tested on Windows, but should also work on both Linux and macOS.
 
 ## Procedure
 
 1. Download and install [OBS Studio](https://obsproject.com).
-2. Start OBS Studio on one screen.
-
+2. Start OBS Studio on one screen and move your web browser to another screen.
+3. Open the SimGait animation page in your web browser and enter the full-screen mode.
+4. In OBS Studio, select "Window Capture" in the "Sources" tab and choose the window of your browser (Firefox, Chrome, etc.).
+5. In OBS Studio, press the "Start Recording" button in the "Controls" tab.
+6. In the SimGait animation full-screen view, press the play button or drag the slider manually, change the viewpoint, etc.
+7. Once your movie is complete, press the the "Stop Recording" button in OBS Studio.
+8. You movie is saved in your local "Videos" folder.
