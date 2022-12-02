@@ -1,4 +1,4 @@
-# How to record a video of a Simgait animation
+# How to record a video of a SimGait web animation
 
 ## Requirements
 
