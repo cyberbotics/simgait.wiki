@@ -14,4 +14,4 @@ This procedure was tested on Windows, but should also work on both Linux and mac
 5. In OBS Studio, press the "Start Recording" button in the "Controls" tab.
 6. In the SimGait animation full-screen view, press the play button or drag the slider manually, change the viewpoint, etc.
 7. Once your movie is complete, press the the "Stop Recording" button in OBS Studio.
-8. You movie is saved in your local "Videos" folder.
+8. Your movie is saved in your local "Videos" folder.
