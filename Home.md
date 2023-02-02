@@ -3,7 +3,7 @@
 ## Requirements
 
 Ideally, you should have two screens connected to your computer: on one screen, you will run the SimGait animation in full-screen. On the other screen, you will have the movie capture software running.
-This procedure was tested on Windows, but should also work on both Linux and macOS.
+This procedure was tested on Windows and Linux, but should also work on macOS.
 
 ## Procedure
 
